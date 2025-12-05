@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #3366cc;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+nav.navas {
+    background-color: #222;
+    position: sticky;
+    top: 0;
+    width: 100%;
+}
+
+nav.navas ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav.navas a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px;
+}
+
+nav.navas a:hover {
+    background-color: #444;
+}
+
+img {
+    width: 50%;
+}
+
+main {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+aside {
+    width: 25%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+aside img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+article {
+    width: 75%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+article img {
+    width: 300px;
+    max-width: 100%;
+}
+
+.img-border {
+    border: 2px solid black;
+}
+
+.boton {
+    display: inline-block;
+    text-decoration: none;
+    background:blue;
+    color: white;
+    padding: 14px 28px;
+    margin: 12px;
+    border-radius: 12px;
+    font-size: 20px;
+    border: 2px solid transparent;
+}
+
+.boton:hover {
+    background: turquoise;                      
+    border-color: white;
+}
+
+
+footer {
+    background-color: #3366cc;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
